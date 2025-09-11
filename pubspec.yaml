@@ -1,4 +1,4 @@
-name: _flutter_packages
+name: flutter_markdown_custom
 
 environment:
   sdk: ^3.8.0-0
